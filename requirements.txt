@@ -1,0 +1,52 @@
+# 🔤 Llama4 Ortografía AI - Dependencias
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 📦 DEPENDENCIAS PRINCIPALES - Aplicación Llama4 Ortografía
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# 🎨 Interfaz Gráfica Moderna
+customtkinter>=5.2.0          # Biblioteca para interfaces modernas con tema oscuro
+
+# 🤖 Inteligencia Artificial - Cerebras API  
+cerebras-cloud-sdk>=1.0.0     # SDK oficial de Cerebras AI para acceso a modelos Llama
+
+# 📋 Gestión de Portapapeles
+pyperclip>=1.8.2              # Copia y pega texto del/al portapapeles del sistema
+
+# 🔐 Variables de Entorno
+python-dotenv>=1.0.0          # Carga variables de entorno desde archivo .env
+
+# 🔒 Certificados SSL (Opcional para entornos corporativos)
+certifi>=2023.7.22           # Certificados SSL actualizados
+urllib3>=2.0.0               # Cliente HTTP con soporte SSL avanzado
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 📋 DEPENDENCIAS DEL SISTEMA BASE
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Las siguientes bibliotecas vienen incluidas con Python 3.8+:
+# - tkinter (interfaz gráfica base)
+# - threading (manejo de hilos)
+# - os (operaciones del sistema)
+# - ssl (conexiones seguras)
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 🔧 NOTAS DE INSTALACIÓN
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Para instalar todas las dependencias:
+# pip install -r requirements.txt
+
+# Para entornos de desarrollo, considera usar un ambiente virtual:
+# python -m venv venv
+# venv\Scripts\activate  # Windows
+# source venv/bin/activate  # Linux/Mac
+# pip install -r requirements.txt
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 🐍 COMPATIBILIDAD DE PYTHON
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Versión mínima requerida: Python 3.8+
+# Probado en: Python 3.8, 3.9, 3.10, 3.11, 3.12
+# Sistema operativo: Windows, macOS, Linux

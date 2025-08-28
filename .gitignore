@@ -1,0 +1,213 @@
+# 🔤 Llama4 Ortografía AI - Configuraciones Git
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 🔐 ARCHIVOS DE CONFIGURACIÓN SENSIBLES
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Variables de entorno con API keys y configuraciones sensibles
+.env
+.env.local
+.env.production
+.env.staging
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 🐍 ARCHIVOS ESPECÍFICOS DE PYTHON
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Bytecode compilado de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de distribución / packaging
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Instalador de PyPI
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 🧪 ENTORNOS VIRTUALES
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Entornos virtuales de Python
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Entornos virtuales comunes
+venv/
+ENV/
+env/
+.venv/
+.ENV/
+.env/
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 💻 ARCHIVOS DEL SISTEMA OPERATIVO
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 🔧 HERRAMIENTAS DE DESARROLLO
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# PyCharm
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 📊 ARCHIVOS DE LOG Y DATOS TEMPORALES
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Logs de la aplicación
+*.log
+logs/
+*.out
+
+# Archivos temporales
+*.tmp
+*.temp
+*.bak
+*.swp
+*.orig
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 🔒 CERTIFICADOS Y ARCHIVOS DE SEGURIDAD
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Certificados SSL privados
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# Archivos de configuración con credenciales
+config.ini
+settings.json
+secrets.json
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 📱 ARCHIVOS ESPECÍFICOS DE LA APLICACIÓN
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Archivos de configuración local de usuario
+user_preferences.json
+app_settings.json
+recent_files.json
+
+# Cache de la aplicación
+cache/
+.cache/
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 🎯 ARCHIVOS DE PRUEBAS
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Archivos de prueba
+test_output/
+test_results/
+*.test
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# 📦 ARCHIVOS DE EMPAQUETADO
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Archivos de instalador
+*.exe
+*.msi
+*.dmg
+*.pkg
+*.deb
+*.rpm
+
+# Archivos comprimidos
+*.zip
+*.tar.gz
+*.rar
